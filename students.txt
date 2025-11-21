@@ -1,0 +1,5 @@
+Ali,20,85
+Zara,19,92
+Hassan,21,78
+Hina,22,88
+Omar,20,67
